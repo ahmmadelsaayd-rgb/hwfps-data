@@ -1,5 +1,8 @@
 {
     "cpus": [],
     "gpus": [],
-    "games": []
+    "games": [
+        { "name": "Forza Horizon 6 (FH6)", "fps": 80, "cpu": 130, "vram": 8, "ram": 16, "cap": 0, "up": 1 },
+        { "name": "The Crew Motorfest", "fps": 70, "cpu": 100, "vram": 6, "ram": 8, "cap": 60, "up": 0 }
+    ]
 }
